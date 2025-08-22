@@ -1,0 +1,46 @@
+{
+	"name": "waitrai",
+	"private": true,
+	"version": "0.0.1",
+	"type": "module",
+	"scripts": {
+		"dev": "vite dev",
+		"build": "vite build",
+		"preview": "vite preview",
+		"check": "svelte-check --tsconfig ./tsconfig.json",
+		"check:watch": "svelte-check --tsconfig ./tsconfig.json --watch"
+	},
+	"devDependencies": {
+		"@sveltejs/adapter-auto": "^3.0.0",
+		"@sveltejs/kit": "^2.5.27",
+		"@sveltejs/vite-plugin-svelte": "^4.0.0",
+		"@tailwindcss/vite": "^4.0.0",
+		"@types/chart.js": "^2.9.41",
+		"autoprefixer": "^10.4.21",
+		"postcss": "^8.5.5",
+		"svelte": "^5.0.0",
+		"svelte-check": "^4.0.0",
+		"tailwindcss": "^4.0.0",
+		"tsx": "^4.20.4",
+		"typescript": "^5.5.0",
+		"vite": "^5.4.4"
+	},
+	"dependencies": {
+		"@google/genai": "^1.14.0",
+		"@iconify/svelte": "^5.0.0",
+		"@llamaindex/google": "^0.3.20",
+		"@llamaindex/qdrant": "^0.1.30",
+		"@llamaindex/workflow": "^1.1.21",
+		"@mendable/firecrawl-js": "^1.29.3",
+		"@qdrant/js-client-rest": "^1.14.1",
+		"@sveltejs/adapter-vercel": "^5.7.2",
+		"chart.js": "^4.5.0",
+		"dotenv": "^16.6.1",
+		"firebase": "^11.9.1",
+		"firebase-admin": "^13.4.0",
+		"llamaindex": "^0.11.8",
+		"svelte-markdown": "^0.4.1",
+		"ts-node": "^10.9.2",
+		"zod": "^3.25.64"
+	}
+}
